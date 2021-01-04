@@ -115,3 +115,42 @@
 "total": 20348
 }
 ```
+
+### /api/app/10916
+- Show the certain App with comments
+- Example
+```
+{
+"app": {
+"id": 10916,
+"name": "10 Best Foods for You",
+"category": "HEALTH_AND_FITNESS",
+"rating": "4",
+"reviews": "2490",
+"size": "3.8M",
+"installs": "500,000+",
+"type": "Free",
+"price": "0",
+"content_range": "Everyone 10+",
+"genres": "Health & Fitness",
+"last_update": "February 17, 2017",
+"current_version": "1.9",
+"android_version": "2.3.3 and up",
+"created_at": "2020-12-31T16:13:09.000000Z",
+"updated_at": "2020-12-31T16:13:09.000000Z"
+},
+"comments": {
+"data": [
+{
+"id": 64297,
+"app": "10 Best Foods for You",
+"review": "a8555",
+"sentiment": "1",
+"sentiment_polarity": "2",
+"sentiment_subjectivity": "2",
+"created_at": "2021-01-01T12:00:40.000000Z",
+"updated_at": "2021-01-01T12:00:40.000000Z"
+}
+]
+}
+```
