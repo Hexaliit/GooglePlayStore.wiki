@@ -332,3 +332,53 @@ list of Apps of a specific category:
 }
      ]
 ```
+### /api/rating?from=3&to=4
+- Lists Apps Between Specific Rating Range:
+- Example 
+```
+"data": [
+{
+"id": 3,
+"name": "Coloring book moana",
+"category": "ART_AND_DESIGN",
+"rating": "3.9",
+"reviews": "967",
+"size": "14M",
+"installs": "500,000+",
+"type": "Free",
+"price": "0",
+"content_range": "Everyone",
+"genres": "Art & Design;Pretend Play",
+"last_update": "January 15, 2018",
+"current_version": "2.0.0",
+"android_version": "4.0.3 and up",
+"created_at": "2020-12-31T16:10:34.000000Z",
+"updated_at": "2020-12-31T16:10:34.000000Z"
+}
+     ]
+```
+### /api/search?search=
+- Search for a specific App
+- Example
+```
+{
+"id": 55,
+"name": "American Muscle Car Race",
+"category": "AUTO_AND_VEHICLES",
+"rating": "3.9",
+"reviews": "129",
+"size": "35M",
+"installs": "100,000+",
+"type": "Free",
+"price": "0",
+"content_range": "Everyone",
+"genres": "Auto & Vehicles",
+"last_update": "July 26, 2018",
+"current_version": "3",
+"android_version": "4.1 and up",
+"created_at": "2020-12-31T16:10:34.000000Z",
+"updated_at": "2020-12-31T16:10:34.000000Z"
+}
+     ]
+```
+ result is shown for ``` American Muscle Car Race ```
