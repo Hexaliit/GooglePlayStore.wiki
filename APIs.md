@@ -154,3 +154,181 @@
        ]
 }
 ```
+
+### /api/app/free
+- List of free Apps
+- Example
+```
+"data": [
+{
+"id": 2,
+"name": "Photo Editor & Candy Camera & Grid & ScrapBook",
+"category": "ART_AND_DESIGN",
+"rating": "4.1",
+"reviews": "159",
+"size": "19M",
+"installs": "10,000+",
+"type": "Free",
+"price": "0",
+"content_range": "Everyone",
+"genres": "Art & Design",
+"last_update": "January 7, 2018",
+"current_version": "1.0.0",
+"android_version": "4.0.3 and up",
+"created_at": "2020-12-31T16:10:34.000000Z",
+"updated_at": "2020-12-31T16:10:34.000000Z"
+}
+     ]
+```
+### /api/paid
+- List of Paid Apps
+- Example
+```
+"data": [
+{
+"id": 2173,
+"name": "All-in-One Mahjong 3",
+"category": "FAMILY",
+"rating": "4.4",
+"reviews": "38",
+"size": "16M",
+"installs": "100+",
+"type": "Paid",
+"price": "$0.99",
+"content_range": "Everyone",
+"genres": "Board;Brain Games",
+"last_update": "June 14, 2018",
+"current_version": "20180609",
+"android_version": "4.0 and up",
+"created_at": "2020-12-31T16:10:46.000000Z",
+"updated_at": "2020-12-31T16:10:46.000000Z"
+}
+     ]
+```
+### /api/genres
+- List all genres
+- Example
+```
+[
+"Action",
+"Action;Action & Adventure",
+"Adventure",
+"Adventure;Action & Adventure",
+"Adventure;Brain Games",
+"Adventure;Education",
+"Arcade",
+"Arcade;Action & Adventure",
+"Arcade;Pretend Play",
+"Art & Design",
+"Art & Design;Action & Adventure",
+"Art & Design;Creativity",
+"Art & Design;Pretend Play",
+"Auto & Vehicles",
+"Beauty",
+"Board",
+"Board;Action & Adventure",
+"Board;Brain Games",
+"Board;Pretend Play",
+"Books & Reference",
+"Books & Reference;Creativity",
+"Books & Reference;Education",
+"Business",
+"Card",
+"Card;Action & Adventure",
+"Card;Brain Games",
+"Casino",
+"Casual"
+]
+```
+list of Apps of a specific genre:
+#### /api/genre/Card
+- Example
+```
+"data": [
+{
+"id": 1658,
+"name": "Solitaire",
+"category": "GAME",
+"rating": "4.7",
+"reviews": "254258",
+"size": "23M",
+"installs": "10,000,000+",
+"type": "Free",
+"price": "0",
+"content_range": "Everyone",
+"genres": "Card",
+"last_update": "August 1, 2018",
+"current_version": "2.137.0",
+"android_version": "4.1 and up",
+"created_at": "2020-12-31T16:10:43.000000Z",
+"updated_at": "2020-12-31T16:10:43.000000Z"
+}
+     ]
+```
+### /api/categories
+- Lists all categories
+- Example
+```
+[
+"1.9",
+"ART_AND_DESIGN",
+"AUTO_AND_VEHICLES",
+"BEAUTY",
+"BOOKS_AND_REFERENCE",
+"BUSINESS",
+"Category",
+"COMICS",
+"COMMUNICATION",
+"DATING",
+"EDUCATION",
+"ENTERTAINMENT",
+"EVENTS",
+"FAMILY",
+"FINANCE",
+"FOOD_AND_DRINK",
+"GAME",
+"HEALTH_AND_FITNESS",
+"HOUSE_AND_HOME",
+"LIBRARIES_AND_DEMO",
+"LIFESTYLE",
+"MAPS_AND_NAVIGATION",
+"MEDICAL",
+"NEWS_AND_MAGAZINES",
+"PARENTING",
+"PERSONALIZATION",
+"PHOTOGRAPHY",
+"PRODUCTIVITY",
+"SHOPPING",
+"SOCIAL",
+"SPORTS",
+"TOOLS",
+"TRAVEL_AND_LOCAL",
+"VIDEO_PLAYERS",
+"WEATHER"
+]
+```
+list of Apps of a specific category:
+#### /api/genre/Tools
+- Example
+```
+"data": [
+{
+"id": 3235,
+"name": "Moto File Manager",
+"category": "TOOLS",
+"rating": "4.1",
+"reviews": "38655",
+"size": "5.9M",
+"installs": "10,000,000+",
+"type": "Free",
+"price": "0",
+"content_range": "Everyone",
+"genres": "Tools",
+"last_update": "February 1, 2018",
+"current_version": "v3.7.93",
+"android_version": "5.0 and up",
+"created_at": "2020-12-31T16:10:51.000000Z",
+"updated_at": "2020-12-31T16:10:51.000000Z"
+}
+     ]
+```
